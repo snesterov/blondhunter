@@ -1,5 +1,38 @@
 [
   {
+    "id": "4874",
+    "title": "Срез #4874",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4874.jpg",
+    "badge": "● В наличии",
+    "badge_type": "stock",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "Blondhunter ул. Земляной Вал, 52/16с1, Москва Девочки ,всем можно приехать на примерку❤️ Студия в центре ,есть свой паркинг💗 +34623375783",
+    "url": "https://t.me/blondhunter/4874"
+  },
+  {
+    "id": "4873",
+    "title": "Срез #4873",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4873.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "Baby hair in stock💗💥❤️💎",
+    "url": "https://t.me/blondhunter/4873"
+  },
+  {
+    "id": "4872",
+    "title": "Срез #61",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4872.jpg",
+    "badge": "● Продан / Sold",
+    "badge_type": "sold",
+    "is_sold": true,
+    "tag": "88 см",
+    "desc": "Низ(down) #61 #39 #31(sold💥) #17 #49 #28 #22 Верх(up) #29 #44 #77(1) #1(продан/sold💥) #84(sold💥) #81 #36 #68 #  88 см(sold💥) #80",
+    "url": "https://t.me/blondhunter/4872"
+  },
+  {
     "id": "4868",
     "title": "Срез #74",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4868.jpg",
@@ -51,7 +84,7 @@
     "badge_type": "fresh",
     "is_sold": false,
     "tag": "143 г",
-    "desc": "#68 10💎 54/143 g 2310 &#036; 190.000 руб",
+    "desc": "#68 10💎 54/143 g",
     "url": "https://t.me/blondhunter/4862"
   },
   {
@@ -97,38 +130,5 @@
     "tag": "Детский блонд",
     "desc": "Эксклюзивный срез детского славянского блонда.",
     "url": "https://t.me/blondhunter/4855"
-  },
-  {
-    "id": "4854",
-    "title": "Срез #4854",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4854.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "One &amp; only ❤️Blondhunter",
-    "url": "https://t.me/blondhunter/4854"
-  },
-  {
-    "id": "4853",
-    "title": "Срез #25",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4853.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "62 см • 210 г",
-    "desc": "#25 Luxury 💎💗💘 62 cm /210 g",
-    "url": "https://t.me/blondhunter/4853"
-  },
-  {
-    "id": "4846",
-    "title": "Срез #16",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4846.jpg",
-    "badge": "● Горячее предложение 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "8 см • 141 г • Тон 8/9 • 195 000 ₽",
-    "desc": "#16 8/9 ~9 54/141g Hot💥💥💥195 т/2310 &#036; Нежнейший блонд ,1я стрижка❤️",
-    "url": "https://t.me/blondhunter/4846"
   }
 ]
