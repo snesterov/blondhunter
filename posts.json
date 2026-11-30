@@ -1,5 +1,49 @@
 [
   {
+    "id": "4883",
+    "title": "Срез #86",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4883.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "48 см • 160 г",
+    "desc": "#86 50/160 g #87 48 cm 161 g",
+    "url": "https://t.me/blondhunter/4883"
+  },
+  {
+    "id": "4882",
+    "title": "Срез #4882",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4882.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "Эксклюзивный срез детского славянского блонда.",
+    "url": "https://t.me/blondhunter/4882"
+  },
+  {
+    "id": "4879",
+    "title": "Срез #16",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4879.jpg",
+    "badge": "● Горячее предложение 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "8 см • 141 г • Тон 8/9 • 177 000 ₽",
+    "desc": "#16 8/9 ~9 54/141g Hot💥💥💥 177 т💥💥💥 Нeжнейший блонд ,1я стрижка❤️",
+    "url": "https://t.me/blondhunter/4879"
+  },
+  {
+    "id": "4877",
+    "title": "Срез #73",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4877.jpg",
+    "badge": "● Кудри 🦁",
+    "badge_type": "curly",
+    "is_sold": false,
+    "tag": "66 см • 175 г • 177 000 ₽ / 1950 €",
+    "desc": "#73 66/175 g 177 т 💥💥💥 2130 &#036;/1950 euro Curly💘",
+    "url": "https://t.me/blondhunter/4877"
+  },
+  {
     "id": "4875",
     "title": "Срез #4875",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4875.jpg",
@@ -86,49 +130,5 @@
     "tag": "48 см • 96 г",
     "desc": "#101 48 cm ,96 g Sold/продан💥",
     "url": "https://t.me/blondhunter/4864"
-  },
-  {
-    "id": "4862",
-    "title": "Срез #68",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4862.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "143 г",
-    "desc": "#68 10💎 54/143 g",
-    "url": "https://t.me/blondhunter/4862"
-  },
-  {
-    "id": "4860",
-    "title": "Срез #17",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4860.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "60 см • 165 г",
-    "desc": "#17 💎🤲10 60 cm/165g 2600&#036; 214.000 руб",
-    "url": "https://t.me/blondhunter/4860"
-  },
-  {
-    "id": "4857",
-    "title": "Срез #33",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4857.jpg",
-    "badge": "● В наличии",
-    "badge_type": "stock",
-    "is_sold": false,
-    "tag": "60 см • 210 г",
-    "desc": "любимая рубрика до и после🧝‍♀️в наращивании использовано 210 гр волос ,смешано 2 хвостика 55 и 60 см My favorite segment: before and after&#",
-    "url": "https://t.me/blondhunter/4857"
-  },
-  {
-    "id": "4856",
-    "title": "Срез #77",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4856.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "153 г • 195 000 ₽ / 2130 €",
-    "desc": "#77(1) 👶 babyyyy 55/153 g 195 т 2130 euro",
-    "url": "https://t.me/blondhunter/4856"
   }
 ]
