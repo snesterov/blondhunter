@@ -1,13 +1,57 @@
 [
   {
-    "id": "4883",
-    "title": "Срез #86",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4883.jpg",
+    "id": "4890",
+    "title": "Срез #29",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4890.jpg",
+    "badge": "● Продан / Sold",
+    "badge_type": "sold",
+    "is_sold": true,
+    "tag": "88 см",
+    "desc": "Верх(up) #29 #44 #77(1) #1(продан/sold💥) #84(sold💥) #81 #36 #68 #  88 см(sold💥) #80 Низ(down) #61 #39 #31(sold💥) #17 #49 #28 #22",
+    "url": "https://t.me/blondhunter/4890"
+  },
+  {
+    "id": "4889",
+    "title": "Срез #55",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4889.jpg",
+    "badge": "● Горячее предложение 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "Тон 8 • 168 000 ₽",
+    "desc": "#55 Русик /dark blond 7/8 80/205 Hot price💥💥💥 168 т Hot hot💥💥💥",
+    "url": "https://t.me/blondhunter/4889"
+  },
+  {
+    "id": "4888",
+    "title": "Срез #28",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4888.jpg",
+    "badge": "● Продан / Sold",
+    "badge_type": "sold",
+    "is_sold": true,
+    "tag": "62 см • 127 г • Тон 8/9 • 168 000 ₽",
+    "desc": "#28 🤩😎 51/142 8/9 ~9 168 т💥💥💥 Silk baby 💗 #39 62 cm/127 g 9/10 168 т💥💥💥💥 #49 (sold/продан💥)",
+    "url": "https://t.me/blondhunter/4888"
+  },
+  {
+    "id": "4887",
+    "title": "Срез #81",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4887.jpg",
     "badge": "● Свежий лот",
     "badge_type": "fresh",
     "is_sold": false,
-    "tag": "48 см • 160 г",
-    "desc": "#86 50/160 g #87 48 cm 161 g",
+    "tag": "60 см • 160 г • Тон 9",
+    "desc": "Невероятной красоты хвост💕💕💕 Absolutely beautiful 🤩 #81 Neww💗 60 cm/160 g Cold 9🙂",
+    "url": "https://t.me/blondhunter/4887"
+  },
+  {
+    "id": "4883",
+    "title": "Срез #86",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4883.jpg",
+    "badge": "● Горячее предложение 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "48 см • 160 г • 168 000 ₽ / 1869 €",
+    "desc": "#86 50/160 g #87 48 cm 161 g родовые завитки ,кудри с рождения😍 natural curls, curls from birth😘 168 т 💥💥💥каждый/1869 euro each 💥💥💥 Hot😍💥",
     "url": "https://t.me/blondhunter/4883"
   },
   {
@@ -28,8 +72,8 @@
     "badge": "● Горячее предложение 🔥",
     "badge_type": "hot",
     "is_sold": false,
-    "tag": "8 см • 141 г • Тон 8/9 • 177 000 ₽",
-    "desc": "#16 8/9 ~9 54/141g Hot💥💥💥 177 т💥💥💥 Нeжнейший блонд ,1я стрижка❤️",
+    "tag": "8 см • 141 г • Тон 8/9 • 177 000 ₽ / 1950 €",
+    "desc": "#16 8/9 ~9 54/141g Hot💥💥💥 177 т💥💥💥/1950 euro Нeжнейший блонд ,1я стрижка❤️",
     "url": "https://t.me/blondhunter/4879"
   },
   {
@@ -86,49 +130,5 @@
     "tag": "88 см",
     "desc": "Низ(down) #61 #39 #31(sold💥) #17 #49 #28 #22 Верх(up) #29 #44 #77(1) #1(продан/sold💥) #84(sold💥) #81 #36 #68 #  88 см(sold💥) #80",
     "url": "https://t.me/blondhunter/4872"
-  },
-  {
-    "id": "4868",
-    "title": "Срез #74",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4868.jpg",
-    "badge": "● Продан / Sold",
-    "badge_type": "sold",
-    "is_sold": true,
-    "tag": "188 г",
-    "desc": "In love🩷 #74 Первая стрижка🫶💗 Baby curly🥰 70/188g Продан/sold💥💥💥",
-    "url": "https://t.me/blondhunter/4868"
-  },
-  {
-    "id": "4866",
-    "title": "Срез #55",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4866.jpg",
-    "badge": "● Горячее предложение 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "Тон 8 • 177 000 ₽",
-    "desc": "#55 Русик /dark blond 7/8 80/205 Hot price💥💥💥 177 т💥",
-    "url": "https://t.me/blondhunter/4866"
-  },
-  {
-    "id": "4865",
-    "title": "Срез #81",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4865.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "60 см • 160 г • Тон 9",
-    "desc": "#81 Neww💗 60 cm/160 g Cold 9🙂",
-    "url": "https://t.me/blondhunter/4865"
-  },
-  {
-    "id": "4864",
-    "title": "Срез #101",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4864.jpg",
-    "badge": "● Продан / Sold",
-    "badge_type": "sold",
-    "is_sold": true,
-    "tag": "48 см • 96 г",
-    "desc": "#101 48 cm ,96 g Sold/продан💥",
-    "url": "https://t.me/blondhunter/4864"
   }
 ]
