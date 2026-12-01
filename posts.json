@@ -1,14 +1,25 @@
 [
   {
-    "id": "4890",
+    "id": "4893",
     "title": "Срез #29",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4890.jpg",
-    "badge": "● Продан / Sold",
-    "badge_type": "sold",
-    "is_sold": true,
-    "tag": "88 см",
-    "desc": "Верх(up) #29 #44 #77(1) #1(продан/sold💥) #84(sold💥) #81 #36 #68 #  88 см(sold💥) #80 Низ(down) #61 #39 #31(sold💥) #17 #49 #28 #22",
-    "url": "https://t.me/blondhunter/4890"
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4893.jpg",
+    "badge": "● Горячее предложение 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "54 см • Тон 9 • 231 000 ₽",
+    "desc": "Last curly 👶 #29❤️ ~9 54 cm,160 231 т  /2760 &#036; Hot price Хвостик дня💥💥💥💥",
+    "url": "https://t.me/blondhunter/4893"
+  },
+  {
+    "id": "4891",
+    "title": "Срез #61",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4891.jpg",
+    "badge": "● Горячее предложение 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "65 см • 168 г • 267 000 ₽ / 2940 €",
+    "desc": "Albino💕 Last one Soft ,thin ,baby,fluffy 😍💕 💗💎 #61,65/168 g 267 т 💥💥💥/2940 euro💥 Hot hot💥💥💥",
+    "url": "https://t.me/blondhunter/4891"
   },
   {
     "id": "4889",
@@ -29,7 +40,7 @@
     "badge_type": "sold",
     "is_sold": true,
     "tag": "62 см • 127 г • Тон 8/9 • 168 000 ₽",
-    "desc": "#28 🤩😎 51/142 8/9 ~9 168 т💥💥💥 Silk baby 💗 #39 62 cm/127 g 9/10 168 т💥💥💥💥 #49 (sold/продан💥)",
+    "desc": "#28 🤩😎 51/142 8/9 ~9 168 т💥💥💥2031&#036; Silk baby 💗 #39 62 cm/127 g 9/10 168 т💥💥💥💥2031 &#036; #49 (sold/продан💥)",
     "url": "https://t.me/blondhunter/4888"
   },
   {
@@ -119,16 +130,5 @@
     "tag": "Детский блонд",
     "desc": "Baby hair in stock💗💥❤️💎",
     "url": "https://t.me/blondhunter/4873"
-  },
-  {
-    "id": "4872",
-    "title": "Срез #61",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4872.jpg",
-    "badge": "● Продан / Sold",
-    "badge_type": "sold",
-    "is_sold": true,
-    "tag": "88 см",
-    "desc": "Низ(down) #61 #39 #31(sold💥) #17 #49 #28 #22 Верх(up) #29 #44 #77(1) #1(продан/sold💥) #84(sold💥) #81 #36 #68 #  88 см(sold💥) #80",
-    "url": "https://t.me/blondhunter/4872"
   }
 ]
