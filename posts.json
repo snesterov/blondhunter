@@ -1,5 +1,38 @@
 [
   {
+    "id": "4949",
+    "title": "Срез #4949",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4949.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "Эксклюзивный срез детского славянского блонда.",
+    "url": "https://t.me/blondhunter/4949"
+  },
+  {
+    "id": "4947",
+    "title": "Срез #73",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4947.jpg",
+    "badge": "● Кудри 🦁",
+    "badge_type": "curly",
+    "is_sold": false,
+    "tag": "66 см • 175 г • 177 000 ₽ / 1950 €",
+    "desc": "#73 66/175 g 177 т 💥💥💥 2130 &#036;/1950 euro Curly💘",
+    "url": "https://t.me/blondhunter/4947"
+  },
+  {
+    "id": "4945",
+    "title": "Срез #55",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4945.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Тон 8 • 159 000 ₽",
+    "desc": "#55 Русик /dark blond 7/8 80/205 Last price💥 159 т💥💥💥 1915&#036;",
+    "url": "https://t.me/blondhunter/4945"
+  },
+  {
     "id": "4944",
     "title": "Срез #4944",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4944.jpg",
@@ -97,38 +130,5 @@
     "tag": "161 г",
     "desc": "#42(k) 68/161 g New",
     "url": "https://t.me/blondhunter/4933"
-  },
-  {
-    "id": "4932",
-    "title": "Срез #4932",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4932.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "60 см • 135 г",
-    "desc": "New🔆(K) 60 cm ,135 g",
-    "url": "https://t.me/blondhunter/4932"
-  },
-  {
-    "id": "4931",
-    "title": "Срез #4931",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4931.jpg",
-    "badge": "● Продан / Sold",
-    "badge_type": "sold",
-    "is_sold": true,
-    "tag": "Детский блонд",
-    "desc": "Sold/продан🌶️",
-    "url": "https://t.me/blondhunter/4931"
-  },
-  {
-    "id": "4930",
-    "title": "Срез #4930",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4930.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "50 см • 128 г",
-    "desc": "50 cm/128 g",
-    "url": "https://t.me/blondhunter/4930"
   }
 ]
