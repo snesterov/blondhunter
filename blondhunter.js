@@ -1434,7 +1434,7 @@ html, body {
             var btnClassEn = isSold ? 'bh-card-btn-act bh-btn-request-analog' : 'bh-card-btn-act bh-btn-wa-act';
             actBtn = '<a href="' + p.wa_url + '" target="_blank" rel="noopener" class="' + btnClassEn + '">' + btnTextEn + '</a>';
           } else if (USE_RU_WA) {
-            var ruLotName = p.title || ('#' + p.id);
+            var ruLotName = (p.title || ('#' + p.id)).replace(/^Срез\s+/i, '');
             var ruWaText = encodeURIComponent(isSold ? ('Здравствуйте, Ольга! Интересует аналог проданного среза ' + ruLotName + '.') : ('Здравствуйте, Ольга! Хочу забронировать срез ' + ruLotName + '.'));
             var ruWaHref = 'https://wa.me/' + WA_PHONE + '?text=' + ruWaText;
             var btnTextRuWa = isSold ? 'Запросить аналог в WhatsApp ↗' : 'Забронировать в WhatsApp ↗';
