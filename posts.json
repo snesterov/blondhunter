@@ -1,5 +1,16 @@
 [
   {
+    "id": "4959",
+    "title": "Срез #4959",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4959.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "shine like a diamond💎💗",
+    "url": "https://t.me/blondhunter/4959"
+  },
+  {
     "id": "4958",
     "title": "Срез #44",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4958.jpg",
@@ -119,16 +130,5 @@
     "tag": "Детский блонд",
     "desc": "Magic and the art of hair💎🪬",
     "url": "https://t.me/blondhunter/4938"
-  },
-  {
-    "id": "4936",
-    "title": "Срез #28",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4936.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Тон 8/9 • 141 000 ₽",
-    "desc": "Tail of the day💥💥💥 Хвостик дня💗 #28 🤩😎 51/142 ~8/9, ~ 9 more 141 т💥💥💥/1770 &#036; +34623375783",
-    "url": "https://t.me/blondhunter/4936"
   }
 ]
