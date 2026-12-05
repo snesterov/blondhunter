@@ -17,6 +17,32 @@
              scriptSrc.indexOf('lang=en') !== -1 ||
              window.location.search.toLowerCase().indexOf('lang=en') !== -1;
 
+  // Переключатель второго мессенджера для русской версии: 'whatsapp' или 'max'
+  var RU_SECONDARY_MESSENGER = 'whatsapp';
+  var WA_PHONE = '79266721978';
+  var MAX_URL = 'https://max.ru/u/f9LHodD0cOKu_NdSA68R7JlIWv1dBiiK_yoA5ITTmEVHTmQdiijwgmxBvBc';
+  var USE_RU_WA = RU_SECONDARY_MESSENGER === 'whatsapp';
+  var WA_DIRECT_RU = 'https://wa.me/' + WA_PHONE + '?text=' + encodeURIComponent('Здравствуйте, Ольга! Хочу уточнить наличие и цены на детские срезы блонда.');
+
+  var ruHeaderActionHtml = USE_RU_WA
+    ? '<a href="' + WA_DIRECT_RU + '" target="_blank" rel="noopener" class="bh-btn bh-btn-wa" style="padding: 8px 16px; font-size: 12px;">Написать в WhatsApp</a>'
+    : '<a href="' + MAX_URL + '" target="_blank" rel="noopener" class="bh-btn bh-btn-gold" style="padding: 8px 16px; font-size: 12px;">Написать в MAX</a>';
+
+  var ruHeroActionHtml = USE_RU_WA
+    ? '<a href="' + WA_DIRECT_RU + '" target="_blank" rel="noopener" class="bh-btn bh-btn-wa">Написать в WhatsApp ↗</a>'
+    : '<a href="' + MAX_URL + '" target="_blank" rel="noopener" class="bh-btn bh-btn-outline">Написать в MAX (без VPN в РФ)</a>';
+
+  var ruFooterMaxLi = USE_RU_WA
+    ? ''
+    : '            <li><a href="' + MAX_URL + '" target="_blank" rel="noopener" class="bh-footer-link">Мессенджер MAX (без VPN) ↗</a></li>\n';
+
+  var ruFloatSecondaryHtml = USE_RU_WA
+    ? '<a href="' + WA_DIRECT_RU + '" target="_blank" rel="noopener" class="bh-float-btn bh-float-wa" title="Написать в WhatsApp">' +
+      '<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.79.47 3.53 1.37 5.07L2 22l5.17-1.36c1.48.81 3.14 1.23 4.87 1.23 5.46 0 9.91-4.45 9.91-9.91A9.87 9.87 0 0 0 12.04 2zm0 18.11c-1.52 0-3.01-.41-4.31-1.18l-.31-.18-3.2.84.85-3.12-.2-.32a8.08 8.08 0 0 1-1.24-4.24c0-4.47 3.64-8.11 8.11-8.11 2.17 0 4.2.85 5.73 2.38a8.06 8.06 0 0 1 2.38 5.73c0 4.47-3.64 8.11-8.11 8.11zm4.44-6.07c-.24-.12-1.44-.71-1.66-.79-.23-.08-.39-.12-.56.12-.16.24-.64.79-.79.95-.14.16-.29.18-.53.06-.24-.12-1.02-.38-1.95-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.02-.37.1-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02s.87 2.34 1 2.51c.12.16 1.72 2.63 4.17 3.68.58.25 1.04.4 1.39.51.59.19 1.12.16 1.54.1.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"/></svg>' +
+      '<span>WhatsApp</span></a>'
+    : '<a href="' + MAX_URL + '" target="_blank" rel="noopener" class="bh-float-btn bh-float-max" title="В MAX (без VPN)">' +
+      '<span class="bh-max-icon">M</span><span>MAX</span></a>';
+
   // 1. Подключение шрифтов
   if (!document.getElementById('bh-fonts')) {
     var fontLink = document.createElement('link');
@@ -1047,7 +1073,7 @@ html, body {
       </div>
       <div class="bh-header-nav">
         <a href="https://t.me/blondhunter" target="_blank" rel="noopener" class="bh-btn bh-btn-outline" style="padding: 8px 16px; font-size: 12px;">Канал в Telegram</a>
-        <a href="https://max.ru/u/f9LHodD0cOKu_NdSA68R7JlIWv1dBiiK_yoA5ITTmEVHTmQdiijwgmxBvBc" target="_blank" rel="noopener" class="bh-btn bh-btn-gold" style="padding: 8px 16px; font-size: 12px;">Написать в MAX</a>
+        ` + ruHeaderActionHtml + `
       </div>
     </div>
   </header>
@@ -1061,7 +1087,7 @@ html, body {
         <p class="bh-hero-subtitle">Редчайшие тонкие детские волосы от Ольги (Blondhunter). Без окрашиваний, без силиконов и перевертышей. Поставки напрямую из студии в Москве и отправка по всему миру.</p>
         <div class="bh-hero-btns">
           <a href="https://t.me/OlgaKryukova777" target="_blank" rel="noopener" class="bh-btn bh-btn-gold">Личка в Telegram (запросить прайс) ↗</a>
-          <a href="https://max.ru/u/f9LHodD0cOKu_NdSA68R7JlIWv1dBiiK_yoA5ITTmEVHTmQdiijwgmxBvBc" target="_blank" rel="noopener" class="bh-btn bh-btn-outline">Написать в MAX (без VPN в РФ)</a>
+          ` + ruHeroActionHtml + `
           <a href="https://t.me/blondhunter" target="_blank" rel="noopener" class="bh-btn bh-btn-tg bh-btn-desktop-only">Канал в Telegram</a>
         </div>
         <div class="bh-stats-grid">
@@ -1112,8 +1138,7 @@ html, body {
           <ul class="bh-footer-links-list">
             <li><a href="https://t.me/OlgaKryukova777" target="_blank" rel="noopener" class="bh-footer-link">Личка Ольги: @OlgaKryukova777 ↗</a></li>
             <li><a href="https://t.me/blondhunter" target="_blank" rel="noopener" class="bh-footer-link">Telegram-канал: @blondhunter ↗</a></li>
-            <li><a href="https://max.ru/u/f9LHodD0cOKu_NdSA68R7JlIWv1dBiiK_yoA5ITTmEVHTmQdiijwgmxBvBc" target="_blank" rel="noopener" class="bh-footer-link">Мессенджер MAX (без VPN) ↗</a></li>
-            <li><a href="https://wa.me/79266721978" target="_blank" rel="noopener" class="bh-footer-link">WhatsApp: +7 (926) 672-19-78 ↗</a></li>
+` + ruFooterMaxLi + `            <li><a href="https://wa.me/79266721978" target="_blank" rel="noopener" class="bh-footer-link">WhatsApp: +7 (926) 672-19-78 ↗</a></li>
           </ul>
         </div>
         <div>
@@ -1136,16 +1161,13 @@ html, body {
     </div>
   </footer>
 
-  <!-- ПЛАВАЮЩИЙ ЛЮКСОВЫЙ ВИДЖЕТ СВЯЗИ (RU: TELEGRAM + MAX) -->
+  <!-- ПЛАВАЮЩИЙ ЛЮКСОВЫЙ ВИДЖЕТ СВЯЗИ (RU) -->
   <div class="bh-float-widget" id="bh-float-widget">
     <a href="https://t.me/OlgaKryukova777" target="_blank" rel="noopener" class="bh-float-btn bh-float-tg" title="Личка в Telegram">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.37.75-.56 2.94-1.28 4.91-2.12 5.89-2.54 2.81-1.17 3.39-1.37 3.77-1.38.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.23 0 .38z"/></svg>
       <span>Telegram</span>
     </a>
-    <a href="https://max.ru/u/f9LHodD0cOKu_NdSA68R7JlIWv1dBiiK_yoA5ITTmEVHTmQdiijwgmxBvBc" target="_blank" rel="noopener" class="bh-float-btn bh-float-max" title="В MAX (без VPN)">
-      <span class="bh-max-icon">M</span>
-      <span>MAX</span>
-    </a>
+` + ruFloatSecondaryHtml + `
   </div>
 </div>`;
 
@@ -1339,8 +1361,8 @@ html, body {
 
         <h4>` + (isEn ? '2. Direct Messaging & Orders' : '2. Оформление заказов и связь') + `</h4>
         <p>` + (isEn ? 
-          'All communication regarding ponytail lots is performed directly through official channels: WhatsApp (+7 926 672-19-78), Telegram (@OlgaKryukova777), and MAX. We never sell or transfer personal data to third parties.' : 
-          'Все заказы и консультации осуществляются напрямую через защищенные каналы связи: Telegram (@OlgaKryukova777), WhatsApp (+7 926 672-19-78) и мессенджер MAX. Ваши контакты не передаются сторонним организациям.') + `</p>
+          'All communication regarding ponytail lots is performed directly through official channels: WhatsApp (+7 926 672-19-78) and Telegram (@OlgaKryukova777). We never sell or transfer personal data to third parties.' : 
+          (USE_RU_WA ? 'Все заказы и консультации осуществляются напрямую через защищенные каналы связи: Telegram (@OlgaKryukova777) и WhatsApp (+7 926 672-19-78). Ваши контакты не передаются сторонним организациям.' : 'Все заказы и консультации осуществляются напрямую через защищенные каналы связи: Telegram (@OlgaKryukova777), WhatsApp (+7 926 672-19-78) и мессенджер MAX. Ваши контакты не передаются сторонним организациям.')) + `</p>
 
         <h4>` + (isEn ? '3. Cookie Usage' : '3. Использование файлов Cookie') + `</h4>
         <p>` + (isEn ? 
@@ -1411,10 +1433,17 @@ html, body {
             var btnTextEn = isSold ? 'Request Similar Cut via WhatsApp ↗' : 'Order via WhatsApp ↗';
             var btnClassEn = isSold ? 'bh-card-btn-act bh-btn-request-analog' : 'bh-card-btn-act bh-btn-wa-act';
             actBtn = '<a href="' + p.wa_url + '" target="_blank" rel="noopener" class="' + btnClassEn + '">' + btnTextEn + '</a>';
+          } else if (USE_RU_WA) {
+            var ruLotName = p.title || ('#' + p.id);
+            var ruWaText = encodeURIComponent(isSold ? ('Здравствуйте, Ольга! Интересует аналог проданного среза ' + ruLotName + '.') : ('Здравствуйте, Ольга! Хочу забронировать срез ' + ruLotName + '.'));
+            var ruWaHref = 'https://wa.me/' + WA_PHONE + '?text=' + ruWaText;
+            var btnTextRuWa = isSold ? 'Запросить аналог в WhatsApp ↗' : 'Забронировать в WhatsApp ↗';
+            var btnClassRuWa = isSold ? 'bh-card-btn-act bh-btn-request-analog' : 'bh-card-btn-act bh-btn-wa-act';
+            actBtn = '<a href="' + ruWaHref + '" target="_blank" rel="noopener" class="' + btnClassRuWa + '">' + btnTextRuWa + '</a>';
           } else {
             var btnTextRu = isSold ? 'Запросить аналог в MAX (без VPN)' : 'Забронировать в MAX (без VPN)';
             var btnClassRu = isSold ? 'bh-card-btn-act bh-btn-request-analog' : 'bh-card-btn-act bh-btn-max-act';
-            actBtn = '<a href="https://max.ru/u/f9LHodD0cOKu_NdSA68R7JlIWv1dBiiK_yoA5ITTmEVHTmQdiijwgmxBvBc" target="_blank" rel="noopener" class="' + btnClassRu + '">' + btnTextRu + '</a>';
+            actBtn = '<a href="' + MAX_URL + '" target="_blank" rel="noopener" class="' + btnClassRu + '">' + btnTextRu + '</a>';
           }
 
           out += '<div class="' + cardClass + '">' +
@@ -1546,7 +1575,7 @@ html, body {
   // BLONDHUNTER BULLETPROOF METRIKA TRACKING
   // ==========================================
   document.addEventListener('click', function(e) {
-    var target = e.target && e.target.closest ? e.target.closest('a, button, .bh-card-btn-tg, .bh-btn-max-act, .bh-btn-request-analog') : null;
+    var target = e.target && e.target.closest ? e.target.closest('a, button, .bh-card-btn-tg, .bh-btn-max-act, .bh-btn-wa-act, .bh-float-wa, .bh-btn-wa, .bh-btn-request-analog') : null;
     if (!target) return;
     var href = (target.getAttribute('href') || target.getAttribute('data-href') || '').toLowerCase();
     
@@ -1563,8 +1592,19 @@ html, body {
       }
     }
 
-    // 2. MAX clicks
-    if (href.indexOf('max.ru') !== -1 || target.classList.contains('bh-btn-max-act') || target.classList.contains('bh-btn-request-analog')) {
+    // 2. WhatsApp clicks
+    if (href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp.com') !== -1 || target.classList.contains('bh-btn-wa-act') || target.classList.contains('bh-float-wa') || target.classList.contains('bh-btn-wa')) {
+      if (typeof ym !== 'undefined') {
+        try {
+          ym(98769271, 'reachGoal', '349614807'); // Переход в Ватсап
+          ym(98769271, 'reachGoal', '349621206'); // Автоцель: переход в мессенджер
+          ym(98769271, 'extLink', href || ('https://wa.me/' + WA_PHONE));
+        } catch (err) { console.error('YM WA error:', err); }
+      }
+    }
+
+    // 3. MAX clicks
+    if (href.indexOf('max.ru') !== -1 || target.classList.contains('bh-btn-max-act') || (!USE_RU_WA && target.classList.contains('bh-btn-request-analog'))) {
       if (typeof ym !== 'undefined') {
         try {
           ym(98769271, 'reachGoal', '547886889'); // MAX
