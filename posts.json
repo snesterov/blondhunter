@@ -1,5 +1,27 @@
 [
   {
+    "id": "4978",
+    "title": "Срез #4978",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4978.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "как вам трешовые цены на скупку🥹с каждой  неделей все трешовей и трешовей.А спрос и покупательская способность не стала выше What do you thi",
+    "url": "https://t.me/blondhunter/4978"
+  },
+  {
+    "id": "4976",
+    "title": "Срез #28",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4976.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Тон 8/9 • 132 000 ₽",
+    "desc": "#28🌶️ On sale💥💥💥💗 #28 🤩😎 51/142 ~ 8/9, ~9 more +34623375783 Last price💥💥💥 132 т💥💥💥",
+    "url": "https://t.me/blondhunter/4976"
+  },
+  {
     "id": "4974",
     "title": "Срез #33",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4974.jpg",
@@ -18,7 +40,7 @@
     "badge_type": "hot",
     "is_sold": false,
     "tag": "65 см • 168 г • 213 000 ₽",
-    "desc": "Albino❤️ 💗💎 #61,65/168 g Hot price💥💥💥213 т💥",
+    "desc": "Albino❤️ 💗💎 #61,65/168 g Hot price💥💥💥213 т💥 Booked Elena💥 Бронь Елена💥",
     "url": "https://t.me/blondhunter/4973"
   },
   {
@@ -66,17 +88,6 @@
     "url": "https://t.me/blondhunter/4968"
   },
   {
-    "id": "4967",
-    "title": "Срез #28",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4967.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Тон 8/9 • 141 000 ₽",
-    "desc": "#28🌶️ On sale💥💥💥💗 #28 🤩😎 51/142 ~ 8/9, ~9 more 141 т💥💥💥/1770 &#036; +34623375783",
-    "url": "https://t.me/blondhunter/4967"
-  },
-  {
     "id": "4966",
     "title": "Срез #16",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4966.jpg",
@@ -113,22 +124,11 @@
     "id": "4962",
     "title": "Срез #77",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4962.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
+    "badge": "● Продан / Sold",
+    "badge_type": "sold",
+    "is_sold": true,
     "tag": "153 г • 175 000 ₽ / 1950 €",
-    "desc": "#77(1) ,55/153 g,1950 euro 175000 руб💥💥💥 +34623375783",
+    "desc": "#77(1) ,55/153 g,1950 euro 175000 р Продан/sold💥💥💥 +34623375783",
     "url": "https://t.me/blondhunter/4962"
-  },
-  {
-    "id": "4961",
-    "title": "Срез #44",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4961.jpg",
-    "badge": "● В наличии",
-    "badge_type": "stock",
-    "is_sold": false,
-    "tag": "60 см • 161 г • 2950 €",
-    "desc": "Самый светлый из наличия в Москве на данный момент😍💝 #44 Just few baby blond in stock left🩷🥰 60 cm 161 g 💘 2950 euro 266.000 руб 3210&#036;",
-    "url": "https://t.me/blondhunter/4961"
   }
 ]

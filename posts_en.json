@@ -1,5 +1,29 @@
 [
   {
+    "id": "4978",
+    "title": "Hair Cut #4978",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4978.jpg",
+    "badge": "● Fresh Arrival",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Virgin Slavic Blonde",
+    "desc": "Exclusive virgin child blonde (Virgin Slavic Blonde). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
+    "url": "https://t.me/blondhunter/4978",
+    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%234978%20%28Virgin%20Slavic%20Blonde%29.%20Is%20it%20available%3F"
+  },
+  {
+    "id": "4976",
+    "title": "Hair Cut #28",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4976.jpg",
+    "badge": "● Fresh Arrival",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Tone 8/9 • 132 000 ₽",
+    "desc": "Exclusive virgin child blonde (Tone 8/9 • 132 000 ₽). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
+    "url": "https://t.me/blondhunter/4976",
+    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2328%20%28Tone%208/9%20%E2%80%A2%20132%20000%20%E2%82%BD%29.%20Is%20it%20available%3F"
+  },
+  {
     "id": "4974",
     "title": "Hair Cut #33",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4974.jpg",
@@ -72,18 +96,6 @@
     "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2325%20%2862%20cm%20%E2%80%A2%20210%20g%20%E2%80%A2%20Tone%208/9%20%E2%80%A2%209%20000%20%E2%82%BD%29.%20Is%20it%20available%3F"
   },
   {
-    "id": "4967",
-    "title": "Hair Cut #28",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4967.jpg",
-    "badge": "● Fresh Arrival",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Tone 8/9 • 141 000 ₽",
-    "desc": "Exclusive virgin child blonde (Tone 8/9 • 141 000 ₽). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
-    "url": "https://t.me/blondhunter/4967",
-    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2328%20%28Tone%208/9%20%E2%80%A2%20141%20000%20%E2%82%BD%29.%20Is%20it%20available%3F"
-  },
-  {
     "id": "4966",
     "title": "Hair Cut #16",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4966.jpg",
@@ -123,24 +135,12 @@
     "id": "4962",
     "title": "Hair Cut #77",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4962.jpg",
-    "badge": "● Fresh Arrival",
-    "badge_type": "fresh",
-    "is_sold": false,
+    "badge": "● Sold Out",
+    "badge_type": "sold",
+    "is_sold": true,
     "tag": "153 g • 175 000 ₽ / €1950",
     "desc": "Exclusive virgin child blonde (153 g • 175 000 ₽ / €1950). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
     "url": "https://t.me/blondhunter/4962",
-    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2377%20%28153%20g%20%E2%80%A2%20175%20000%20%E2%82%BD%20/%20%E2%82%AC1950%29.%20Is%20it%20available%3F"
-  },
-  {
-    "id": "4961",
-    "title": "Hair Cut #44",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4961.jpg",
-    "badge": "● In Stock",
-    "badge_type": "stock",
-    "is_sold": false,
-    "tag": "60 cm • 161 g • €2950",
-    "desc": "Exclusive virgin child blonde (60 cm • 161 g • €2950). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
-    "url": "https://t.me/blondhunter/4961",
-    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2344%20%2860%20cm%20%E2%80%A2%20161%20g%20%E2%80%A2%20%E2%82%AC2950%29.%20Is%20it%20available%3F"
+    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20saw%20Hair%20Cut%20%2377%20%28153%20g%20%E2%80%A2%20175%20000%20%E2%82%BD%20/%20%E2%82%AC1950%29%20is%20SOLD%20OUT.%20Can%20you%20show%20me%20similar%20available%20options%3F"
   }
 ]
