@@ -1,5 +1,16 @@
 [
   {
+    "id": "4990",
+    "title": "Срез #1",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4990.jpg",
+    "badge": "● Продан / Sold",
+    "badge_type": "sold",
+    "is_sold": true,
+    "tag": "194 г • Тон 9",
+    "desc": "Superexclusivе❤️❤️❤️🫶💎 #1 Bcn 52 in curly 194 g 9 cold supercurly Expensive💎 Продан/sold💥O❤️",
+    "url": "https://t.me/blondhunter/4990"
+  },
+  {
     "id": "4988",
     "title": "Срез #4988",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4988.jpg",
@@ -119,16 +130,5 @@
     "tag": "Тон 8/9 • 132 000 ₽",
     "desc": "#28🌶️ On sale💥💥💥💗 #28 🤩😎 51/142 ~ 8/9, ~9 more +34623375783 Last price💥💥💥 132 т💥💥💥",
     "url": "https://t.me/blondhunter/4976"
-  },
-  {
-    "id": "4974",
-    "title": "Срез #33",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4974.jpg",
-    "badge": "● Со скидкой",
-    "badge_type": "discount",
-    "is_sold": false,
-    "tag": "Тон 8 • 8 000 ₽",
-    "desc": "клиенты хотят подешевле ,а доноры хотят подороже... В итоге что получается?Ну камон обычный короткий прямой хвост ,7/8 тона за 200.000 рубле",
-    "url": "https://t.me/blondhunter/4974"
   }
 ]

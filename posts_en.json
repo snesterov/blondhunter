@@ -1,5 +1,17 @@
 [
   {
+    "id": "4990",
+    "title": "Hair Cut #1",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4990.jpg",
+    "badge": "● Sold Out",
+    "badge_type": "sold",
+    "is_sold": true,
+    "tag": "194 g • Tone 9",
+    "desc": "Exclusive virgin child blonde (194 g • Tone 9). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
+    "url": "https://t.me/blondhunter/4990",
+    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20saw%20Hair%20Cut%20%231%20%28194%20g%20%E2%80%A2%20Tone%209%29%20is%20SOLD%20OUT.%20Can%20you%20show%20me%20similar%20available%20options%3F"
+  },
+  {
     "id": "4988",
     "title": "Hair Cut #4988",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4988.jpg",
@@ -130,17 +142,5 @@
     "desc": "Exclusive virgin child blonde (Tone 8/9 • 132 000 ₽). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
     "url": "https://t.me/blondhunter/4976",
     "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2328%20%28Tone%208/9%20%E2%80%A2%20132%20000%20%E2%82%BD%29.%20Is%20it%20available%3F"
-  },
-  {
-    "id": "4974",
-    "title": "Hair Cut #33",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4974.jpg",
-    "badge": "● Special Price",
-    "badge_type": "discount",
-    "is_sold": false,
-    "tag": "Tone 8 • 8 000 ₽",
-    "desc": "Exclusive virgin child blonde (Tone 8 • 8 000 ₽). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
-    "url": "https://t.me/blondhunter/4974",
-    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2333%20%28Tone%208%20%E2%80%A2%208%20000%20%E2%82%BD%29.%20Is%20it%20available%3F"
   }
 ]
