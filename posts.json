@@ -1,5 +1,71 @@
 [
   {
+    "id": "4999",
+    "title": "Срез #7",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4999.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "78 см • 208 г • 267 000 ₽ / 2950 €",
+    "desc": "#7 Bcn 78 cm 208 g💎 267 т 2950 euro",
+    "url": "https://t.me/blondhunter/4999"
+  },
+  {
+    "id": "4997",
+    "title": "Срез #5",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4997.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "58 см • 172 г",
+    "desc": "#5 58 cm 172 g💘",
+    "url": "https://t.me/blondhunter/4997"
+  },
+  {
+    "id": "4996",
+    "title": "Срез #2",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4996.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "64 см • 167 г • Тон 8/9 • 267 000 ₽ / 2950 €",
+    "desc": "#2 Bcn 64cm 167 g 8/9 267 т / 2950 euro🌼",
+    "url": "https://t.me/blondhunter/4996"
+  },
+  {
+    "id": "4994",
+    "title": "Срез #4",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4994.jpg",
+    "badge": "● Продан / Sold",
+    "badge_type": "sold",
+    "is_sold": true,
+    "tag": "Детский блонд",
+    "desc": "#4 Sold /продан🌶️",
+    "url": "https://t.me/blondhunter/4994"
+  },
+  {
+    "id": "4993",
+    "title": "Срез #4993",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4993.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "💕",
+    "url": "https://t.me/blondhunter/4993"
+  },
+  {
+    "id": "4991",
+    "title": "Срез #3",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4991.jpg",
+    "badge": "● Кудри 🦁",
+    "badge_type": "curly",
+    "is_sold": false,
+    "tag": "70 см • 155 г • Тон 8/9 • 258 000 ₽ / 2904 €",
+    "desc": "#3❤️Bcn 70 cm 155 g 8/9 Curly/wavy 258 т /2904 euro",
+    "url": "https://t.me/blondhunter/4991"
+  },
+  {
     "id": "4990",
     "title": "Срез #1",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4990.jpg",
@@ -64,71 +130,5 @@
     "tag": "Детский блонд",
     "desc": "All dreams come true,know that🪬💎 Todos los suenos se hacen realidad🙌👩‍❤️‍👨",
     "url": "https://t.me/blondhunter/4984"
-  },
-  {
-    "id": "4983",
-    "title": "Срез #4983",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4983.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "El mundo entero es para ti💎🌏💗",
-    "url": "https://t.me/blondhunter/4983"
-  },
-  {
-    "id": "4982",
-    "title": "Срез #4982",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4982.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "Vamos chicas👯‍♀️Vamos Barcelona😎👯‍♀️todo el mundo 🌏🪬",
-    "url": "https://t.me/blondhunter/4982"
-  },
-  {
-    "id": "4981",
-    "title": "Срез #4981",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4981.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "Vamos Chicas🍒😍",
-    "url": "https://t.me/blondhunter/4981"
-  },
-  {
-    "id": "4980",
-    "title": "Срез #4980",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4980.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "Are you ready for new bestsellers?🎶🦁🐩🩷🩷🩷",
-    "url": "https://t.me/blondhunter/4980"
-  },
-  {
-    "id": "4978",
-    "title": "Срез #4978",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4978.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "как вам трешовые цены на скупку🥹с каждой  неделей все трешовей и трешовей.А спрос и покупательская способность не стала выше What do you thi",
-    "url": "https://t.me/blondhunter/4978"
-  },
-  {
-    "id": "4976",
-    "title": "Срез #28",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_4976.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Тон 8/9 • 132 000 ₽",
-    "desc": "#28🌶️ On sale💥💥💥💗 #28 🤩😎 51/142 ~ 8/9, ~9 more +34623375783 Last price💥💥💥 132 т💥💥💥",
-    "url": "https://t.me/blondhunter/4976"
   }
 ]
