@@ -1,14 +1,36 @@
 [
   {
-    "id": "5047",
+    "id": "5052",
+    "title": "Срез #5",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5052.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "58 см • 165 г • Тон 9",
+    "desc": "#5 58 cm 165 g💘 9💎 9/10  💎",
+    "url": "https://t.me/blondhunter/5052"
+  },
+  {
+    "id": "5051",
     "title": "Срез #10",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5047.jpg",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5051.jpg",
     "badge": "● Кудри 🦁",
     "badge_type": "curly",
     "is_sold": false,
     "tag": "56 см • 193 г • 393 000 ₽",
-    "desc": "New💝exclusive 10 tone Baby 👶 curly on ends🥰 #10 56 cm 193 g Expensive💎 393 т.руб💥",
-    "url": "https://t.me/blondhunter/5047"
+    "desc": "New💝exclusive 10 tone Baby 👶 curly on ends🥰 Родовой завиток🥰 #10 56 cm 193 g Expensive💎 393 т.руб💥 Booked Elena 💥💥Moscow",
+    "url": "https://t.me/blondhunter/5051"
+  },
+  {
+    "id": "5050",
+    "title": "Срез #5050",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5050.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "In Dubai🤩🎶😍",
+    "url": "https://t.me/blondhunter/5050"
   },
   {
     "id": "5044",
@@ -31,17 +53,6 @@
     "tag": "64 см • 167 г • Тон 8/9 • 267 000 ₽ / 2950 €",
     "desc": "#2 64cm 167 g 8/9 267 т / 2950 euro🌼",
     "url": "https://t.me/blondhunter/5043"
-  },
-  {
-    "id": "5041",
-    "title": "Срез #5",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5041.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "58 см • 165 г • Тон 9",
-    "desc": "#5 58 cm 165 g💘 9 cold💎 +34623375783",
-    "url": "https://t.me/blondhunter/5041"
   },
   {
     "id": "5037",
@@ -119,16 +130,5 @@
     "tag": "70 см • 155 г • Тон 8/9",
     "desc": "#3❤️Bcn 70 cm 155 g 8/9 Curly/wavy Продан/sold💥",
     "url": "https://t.me/blondhunter/5021"
-  },
-  {
-    "id": "5020",
-    "title": "Срез #86",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5020.jpg",
-    "badge": "● Горячее предложение 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "48 см • 160 г • 141 000 ₽ / 1577 €",
-    "desc": "#86 50/160 g #87 48 cm 161 g родовые завитки ,кудри с рождения😍 natural curls,🦁💗первые стрижки с малышек😘 141т 💥💥💥каждый/1577  euro each 💥💥💥",
-    "url": "https://t.me/blondhunter/5020"
   }
 ]
