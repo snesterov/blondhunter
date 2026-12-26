@@ -1,5 +1,41 @@
 [
   {
+    "id": "5060",
+    "title": "Hair Cut #11",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5060.jpg",
+    "badge": "● Hot Deal 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "65 cm • 210 g • Tone 8 • 195 000 ₽ / €2202",
+    "desc": "Exclusive virgin child blonde (65 cm • 210 g • Tone 8 • 195 000 ₽ / €2202). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
+    "url": "https://t.me/blondhunter/5060",
+    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2311%20%2865%20cm%20%E2%80%A2%20210%20g%20%E2%80%A2%20Tone%208%20%E2%80%A2%20195%20000%20%E2%82%BD%20/%20%E2%82%AC2202%29.%20Is%20it%20available%3F"
+  },
+  {
+    "id": "5059",
+    "title": "Hair Cut #2",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5059.jpg",
+    "badge": "● Hot Deal 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "64 cm • 167 g • Tone 8/9 • 240 000 ₽",
+    "desc": "Exclusive virgin child blonde (64 cm • 167 g • Tone 8/9 • 240 000 ₽). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
+    "url": "https://t.me/blondhunter/5059",
+    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%232%20%2864%20cm%20%E2%80%A2%20167%20g%20%E2%80%A2%20Tone%208/9%20%E2%80%A2%20240%20000%20%E2%82%BD%29.%20Is%20it%20available%3F"
+  },
+  {
+    "id": "5057",
+    "title": "Hair Cut #8",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5057.jpg",
+    "badge": "● Hot Deal 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "53 cm • 173 g • Tone 8 • 123 000 ₽ / €1390",
+    "desc": "Exclusive virgin child blonde (53 cm • 173 g • Tone 8 • 123 000 ₽ / €1390). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
+    "url": "https://t.me/blondhunter/5057",
+    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%238%20%2853%20cm%20%E2%80%A2%20173%20g%20%E2%80%A2%20Tone%208%20%E2%80%A2%20123%20000%20%E2%82%BD%20/%20%E2%82%AC1390%29.%20Is%20it%20available%3F"
+  },
+  {
     "id": "5056",
     "title": "Hair Cut #13",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5056.jpg",
@@ -13,27 +49,15 @@
   },
   {
     "id": "5055",
-    "title": "Hair Cut #5055",
+    "title": "Hair Cut #15",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5055.jpg",
     "badge": "● Curly Waves 🦁",
     "badge_type": "curly",
     "is_sold": false,
-    "tag": "Virgin Slavic Blonde",
-    "desc": "Exclusive virgin child blonde (Virgin Slavic Blonde). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
+    "tag": "71 cm • 262 g • 195 000 ₽",
+    "desc": "Exclusive virgin child blonde (71 cm • 262 g • 195 000 ₽). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
     "url": "https://t.me/blondhunter/5055",
-    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%235055%20%28Virgin%20Slavic%20Blonde%29.%20Is%20it%20available%3F"
-  },
-  {
-    "id": "5054",
-    "title": "Hair Cut #11",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5054.jpg",
-    "badge": "● Hot Deal 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "65 cm • 210 g • Tone 8 • 195 000 ₽ / €2202",
-    "desc": "Exclusive virgin child blonde (65 cm • 210 g • Tone 8 • 195 000 ₽ / €2202). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
-    "url": "https://t.me/blondhunter/5054",
-    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2311%20%2865%20cm%20%E2%80%A2%20210%20g%20%E2%80%A2%20Tone%208%20%E2%80%A2%20195%20000%20%E2%82%BD%20/%20%E2%82%AC2202%29.%20Is%20it%20available%3F"
+    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%2315%20%2871%20cm%20%E2%80%A2%20262%20g%20%E2%80%A2%20195%20000%20%E2%82%BD%29.%20Is%20it%20available%3F"
   },
   {
     "id": "5052",
@@ -72,18 +96,6 @@
     "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%235050%20%28Virgin%20Slavic%20Blonde%29.%20Is%20it%20available%3F"
   },
   {
-    "id": "5043",
-    "title": "Hair Cut #2",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5043.jpg",
-    "badge": "● Fresh Arrival",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "64 cm • 167 g • Tone 8/9 • 267 000 ₽ / €2950",
-    "desc": "Exclusive virgin child blonde (64 cm • 167 g • Tone 8/9 • 267 000 ₽ / €2950). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
-    "url": "https://t.me/blondhunter/5043",
-    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%232%20%2864%20cm%20%E2%80%A2%20167%20g%20%E2%80%A2%20Tone%208/9%20%E2%80%A2%20267%20000%20%E2%82%BD%20/%20%E2%82%AC2950%29.%20Is%20it%20available%3F"
-  },
-  {
     "id": "5037",
     "title": "Hair Cut #9",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5037.jpg",
@@ -106,18 +118,6 @@
     "desc": "Exclusive virgin child blonde (Virgin Slavic Blonde). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
     "url": "https://t.me/blondhunter/5036",
     "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%235036%20%28Virgin%20Slavic%20Blonde%29.%20Is%20it%20available%3F"
-  },
-  {
-    "id": "5029",
-    "title": "Hair Cut #8",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5029.jpg",
-    "badge": "● Hot Deal 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "53 cm • 173 g • Tone 8 • 141 000 ₽ / €1390",
-    "desc": "Exclusive virgin child blonde (53 cm • 173 g • Tone 8 • 141 000 ₽ / €1390). 100% natural, ethically sourced Slavic hair. Worldwide express delivery.",
-    "url": "https://t.me/blondhunter/5029",
-    "wa_url": "https://wa.me/79266721978?text=Hello%20Olga%21%20I%20would%20like%20to%20order%20Hair%20Cut%20%238%20%2853%20cm%20%E2%80%A2%20173%20g%20%E2%80%A2%20Tone%208%20%E2%80%A2%20141%20000%20%E2%82%BD%20/%20%E2%82%AC1390%29.%20Is%20it%20available%3F"
   },
   {
     "id": "5027",

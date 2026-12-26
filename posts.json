@@ -1,5 +1,38 @@
 [
   {
+    "id": "5060",
+    "title": "Срез #11",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5060.jpg",
+    "badge": "● Горячее предложение 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "65 см • 210 г • Тон 8 • 195 000 ₽ / 2202 €",
+    "desc": "#11 65 cm 210 g 8 tone🌼9 кончики/ends расчесан🍒 Today hot offer (195 000 руб /2202 euro)💥💥💥 Пушист",
+    "url": "https://t.me/blondhunter/5060"
+  },
+  {
+    "id": "5059",
+    "title": "Срез #2",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5059.jpg",
+    "badge": "● Горячее предложение 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "64 см • 167 г • Тон 8/9 • 240 000 ₽",
+    "desc": "#2 64cm 167 g 8/9 Silk ,ideal Густые кончики ,идеальный по всей длине Hot  price💥💥💥 240 т😍 2940&#036;",
+    "url": "https://t.me/blondhunter/5059"
+  },
+  {
+    "id": "5057",
+    "title": "Срез #8",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5057.jpg",
+    "badge": "● Горячее предложение 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "53 см • 173 г • Тон 8 • 123 000 ₽ / 1390 €",
+    "desc": "Silk oil baby 👶 curls #8 53 cm 173 g 6/7 Today hot 💥💥💥 123 т💥💥💥(1390 euro/1481 &#036;)",
+    "url": "https://t.me/blondhunter/5057"
+  },
+  {
     "id": "5056",
     "title": "Срез #13",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5056.jpg",
@@ -12,25 +45,14 @@
   },
   {
     "id": "5055",
-    "title": "Срез #5055",
+    "title": "Срез #15",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5055.jpg",
     "badge": "● Кудри 🦁",
     "badge_type": "curly",
     "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "Невероятной красоты кудряш💗 Тонкий /мягкий 7ка Incredibly beautiful curls💗 Thin/soft 7🌼",
+    "tag": "71 см • 262 г • 195 000 ₽",
+    "desc": "Невероятной красоты кудряш💗 Тонкий /мягкий 7ка #15 71 cm 262 g 195 т💥 2400&#036; Incredibly beautiful curls💗 Thin/soft 7🌼",
     "url": "https://t.me/blondhunter/5055"
-  },
-  {
-    "id": "5054",
-    "title": "Срез #11",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5054.jpg",
-    "badge": "● Горячее предложение 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "65 см • 210 г • Тон 8 • 195 000 ₽ / 2202 €",
-    "desc": "#11 65 cm 210 g 8 tone🌼9 кончики/ends После мытья,не расчесан🍒 Today hot offer (195 000 руб /2202 euro)💥💥💥",
-    "url": "https://t.me/blondhunter/5054"
   },
   {
     "id": "5052",
@@ -40,7 +62,7 @@
     "badge_type": "hot",
     "is_sold": false,
     "tag": "58 см • 165 г • Тон 9 • 276 000 ₽ / 3120 €",
-    "desc": "#5 58 cm 165 g💘 9💎 9/10  💎 276 т.руб💥💥💥 3300&#036; 3120 euro Hot hot",
+    "desc": "#5 58 cm 165 g💘 9💎 9/10  💎 Cold/холод 276 т.руб💥💥💥 3300&#036; 3120 euro Hot hot",
     "url": "https://t.me/blondhunter/5052"
   },
   {
@@ -66,17 +88,6 @@
     "url": "https://t.me/blondhunter/5050"
   },
   {
-    "id": "5043",
-    "title": "Срез #2",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5043.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "64 см • 167 г • Тон 8/9 • 267 000 ₽ / 2950 €",
-    "desc": "#2 64cm 167 g 8/9 267 т / 2950 euro🌼",
-    "url": "https://t.me/blondhunter/5043"
-  },
-  {
     "id": "5037",
     "title": "Срез #9",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5037.jpg",
@@ -97,17 +108,6 @@
     "tag": "Детский блонд",
     "desc": "Эксклюзивный срез детского славянского блонда.",
     "url": "https://t.me/blondhunter/5036"
-  },
-  {
-    "id": "5029",
-    "title": "Срез #8",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5029.jpg",
-    "badge": "● Горячее предложение 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "53 см • 173 г • Тон 8 • 141 000 ₽ / 1390 €",
-    "desc": "Silk oil baby 👶 curls #8 53 cm 173 g 6/7 141 т 1707 &#036; Today hot 💥💥💥 123 т💥💥💥(1390 euro/1481 &#036;)",
-    "url": "https://t.me/blondhunter/5029"
   },
   {
     "id": "5027",
