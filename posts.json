@@ -1,5 +1,16 @@
 [
   {
+    "id": "5061",
+    "title": "Срез #33",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5061.jpg",
+    "badge": "● Со скидкой",
+    "badge_type": "discount",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "девочки😍хороших выходных💗в наличии еще есть эксклюзивы🫶хочется распродать остаток до Нового года.Обьявляю скидочки на остаток.p.s .некоторые",
+    "url": "https://t.me/blondhunter/5061"
+  },
+  {
     "id": "5060",
     "title": "Срез #11",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5060.jpg",
@@ -119,16 +130,5 @@
     "tag": "62 см • 122 г • Тон 9",
     "desc": "New #12 62 см 122 g Слегка тонирован донором (холод) 9 slightly tinted by a donor Продан/sold💥",
     "url": "https://t.me/blondhunter/5027"
-  },
-  {
-    "id": "5023",
-    "title": "Срез #39",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5023.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "@blondhunter collab with @sev&#39;s  Spain 💃 Sound power😎🎶🎧",
-    "url": "https://t.me/blondhunter/5023"
   }
 ]
