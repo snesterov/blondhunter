@@ -1,5 +1,49 @@
 [
   {
+    "id": "5104",
+    "title": "Срез #5104",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5104.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "Эксклюзивный срез детского славянского блонда.",
+    "url": "https://t.me/blondhunter/5104"
+  },
+  {
+    "id": "5102",
+    "title": "Срез #5102",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5102.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "Эксклюзивный срез детского славянского блонда.",
+    "url": "https://t.me/blondhunter/5102"
+  },
+  {
+    "id": "5092",
+    "title": "Срез #5092",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5092.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "Эксклюзивный срез детского славянского блонда.",
+    "url": "https://t.me/blondhunter/5092"
+  },
+  {
+    "id": "5082",
+    "title": "Срез #5082",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5082.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "Эксклюзивный срез детского славянского блонда.",
+    "url": "https://t.me/blondhunter/5082"
+  },
+  {
     "id": "5081",
     "title": "Срез #16",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5081.jpg",
@@ -86,49 +130,5 @@
     "tag": "Тон 8/9 • 114 000 ₽",
     "desc": "#28🌶️ On sale💥💥💥💗 #28 🤩😎 51/142 ~ 8/9, ~9 more +34623375783 114 т 💥💥💥 First haircut/1я стрижка💥💗 1311&#036;",
     "url": "https://t.me/blondhunter/5068"
-  },
-  {
-    "id": "5065",
-    "title": "Срез #14",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5065.jpg",
-    "badge": "● Кудри 🦁",
-    "badge_type": "curly",
-    "is_sold": false,
-    "tag": "68 см • 150 г • 141 000 ₽",
-    "desc": "#14 68 cm/150 g Spiral curly 💝 141 т🥳🌼 1770&#036;",
-    "url": "https://t.me/blondhunter/5065"
-  },
-  {
-    "id": "5061",
-    "title": "Срез #5061",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5061.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "+34623375783",
-    "url": "https://t.me/blondhunter/5061"
-  },
-  {
-    "id": "5060",
-    "title": "Срез #11",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5060.jpg",
-    "badge": "● Горячее предложение 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "65 см • 210 г • Тон 8 • 195 000 ₽ / 2202 €",
-    "desc": "#11 65 cm 210 g 8 tone🌼9 кончики/ends расчесан🍒 Today hot offer (195 000 руб /2202 euro)💥💥💥 Пушист",
-    "url": "https://t.me/blondhunter/5060"
-  },
-  {
-    "id": "5057",
-    "title": "Срез #8",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5057.jpg",
-    "badge": "● Горячее предложение 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "53 см • 173 г • Тон 8 • 123 000 ₽ / 1390 €",
-    "desc": "Silk oil baby 👶 curls #8 53 cm 173 g 6/7 Today hot 💥💥💥 123 т💥💥💥(1390 euro/1481 &#036;)",
-    "url": "https://t.me/blondhunter/5057"
   }
 ]
