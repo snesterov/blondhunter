@@ -1,5 +1,16 @@
 [
   {
+    "id": "5105",
+    "title": "Срез #33",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5105.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "я и моя семья поздравляем дорогих клиентов с наступившим Новым годом🤲💗Дальше только лучше и больше💎💘🪬 My family and I wish our dear clients ",
+    "url": "https://t.me/blondhunter/5105"
+  },
+  {
     "id": "5104",
     "title": "Срез #5104",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5104.jpg",
@@ -119,16 +130,5 @@
     "tag": "48 см • 160 г • 123 000 ₽",
     "desc": "#86 50/160 g #87 48 cm 161 g родовые завитки ,кудри с рождения😍 natural curls,🦁💗первые стрижки с малышек😘 123 т💥💥каждый💥 New Year sale😍 1410",
     "url": "https://t.me/blondhunter/5070"
-  },
-  {
-    "id": "5068",
-    "title": "Срез #28",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5068.jpg",
-    "badge": "● Первый срез 👶",
-    "badge_type": "first",
-    "is_sold": false,
-    "tag": "Тон 8/9 • 114 000 ₽",
-    "desc": "#28🌶️ On sale💥💥💥💗 #28 🤩😎 51/142 ~ 8/9, ~9 more +34623375783 114 т 💥💥💥 First haircut/1я стрижка💥💗 1311&#036;",
-    "url": "https://t.me/blondhunter/5068"
   }
 ]
