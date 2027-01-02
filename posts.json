@@ -1,5 +1,38 @@
 [
   {
+    "id": "5111",
+    "title": "Срез #5111",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5111.jpg",
+    "badge": "● Свежий лот",
+    "badge_type": "fresh",
+    "is_sold": false,
+    "tag": "Детский блонд",
+    "desc": "Эксклюзивный срез детского славянского блонда.",
+    "url": "https://t.me/blondhunter/5111"
+  },
+  {
+    "id": "5110",
+    "title": "Срез #11",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5110.jpg",
+    "badge": "● Горячее предложение 🔥",
+    "badge_type": "hot",
+    "is_sold": false,
+    "tag": "65 см • 210 г • Тон 8 • 177 000 ₽ / 1995 €",
+    "desc": "#11 65 cm 210 g 8 tone🌼9 кончики/ends расчесан🍒 Today hot offer 177 т.💥💥💥 1995 euro💥💥💥",
+    "url": "https://t.me/blondhunter/5110"
+  },
+  {
+    "id": "5109",
+    "title": "Срез #13",
+    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5109.jpg",
+    "badge": "● Кудри 🦁",
+    "badge_type": "curly",
+    "is_sold": false,
+    "tag": "54 см • 178 г • Тон 8/9 • 195 000 ₽ / 2202 €",
+    "desc": "Lovely 👶 curly🥳 New❤️ #13 8/9/10 54cm(есть градация от 52 ,54 см в кудре ,вытянутый до 59 cm) 178 g Today 2202 euro 195 т руб💥💥💥",
+    "url": "https://t.me/blondhunter/5109"
+  },
+  {
     "id": "5108",
     "title": "Срез #28",
     "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5108.jpg",
@@ -97,38 +130,5 @@
     "tag": "64 см • 167 г • Тон 8/9 • 240 000 ₽",
     "desc": "#2 64cm 167 g 8/9 Silk ,ideal Густые кончики ,идеальный по всей длине Hot  price💥💥💥 240 т😍 2940&#036;",
     "url": "https://t.me/blondhunter/5077"
-  },
-  {
-    "id": "5076",
-    "title": "Срез #5076",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5076.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "Passion 💘🦁its more than hair ,is ssense ,filing confident 💝be yourself ,dare to be Страсть 💘🦁 это больше, чем просто волосы, это чувство сти",
-    "url": "https://t.me/blondhunter/5076"
-  },
-  {
-    "id": "5075",
-    "title": "Срез #5075",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5075.jpg",
-    "badge": "● Свежий лот",
-    "badge_type": "fresh",
-    "is_sold": false,
-    "tag": "Детский блонд",
-    "desc": "In stock💝baby platinum blond💎🧊",
-    "url": "https://t.me/blondhunter/5075"
-  },
-  {
-    "id": "5072",
-    "title": "Срез #5",
-    "image": "https://raw.githubusercontent.com/snesterov/blondhunter/main/images/post_5072.jpg",
-    "badge": "● Горячее предложение 🔥",
-    "badge_type": "hot",
-    "is_sold": false,
-    "tag": "58 см • 165 г • Тон 9 • 276 000 ₽ / 3120 €",
-    "desc": "Art. History. Trust. Quality💗 #5 58 cm 165 g💘 9💎 9/10  💎 Cold/холод 276 т.руб💥💥💥 3300&#036; 3120 euro Hot hot In stock 1 day hot 💥💥💥 240 т💥💥",
-    "url": "https://t.me/blondhunter/5072"
   }
 ]
